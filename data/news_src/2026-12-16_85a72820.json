@@ -1,0 +1,26 @@
+{
+ "id": "85a72820",
+ "guid": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+ "title": "Aqua Satellite Eyes Punjab Fires",
+ "url": "https://science.nasa.gov/earth/earth-observatory/aqua-satellite-eyes-punjab-fires/",
+ "date": "2026-12-16",
+ "source": "NASA",
+ "paras": [
+  "Smoky skies have become routine in satellite imagery of northern India in recent decades, particularly from October to December. That’s the season when many farmers in Punjab and other states rush to burn off plant “stubble” after the rice harvest as they prepare to sow winter wheat. The practice contributes to pollution surges that can push particulate matter concentrations well above the amount considered safe, affecting hundreds of millions of people in the densely populated Indo-Gangetic Plain .",
+  "Remote-sensing scientists and other observers track the burning season every year using a range of satellites. Monitoring the 2026 burning season has been particularly illuminating, NASA researchers say, because of the changing orbit of NASA’s Aqua satellite. For nearly two decades, the nearly 25-year-old satellite observed fire activity daily at 1:35 p.m. local time. But starting in 2022, dwindling fuel supplies prevented flight engineers from correcting for atmospheric drag, leading to slight shifts in its orbit that have pushed passes progressively later into the afternoon . By 2026, its afternoon passes over Punjab occurred about two and a half hours later.",
+  "“The later timing allowed Aqua to observe many late-afternoon fires in 2026 that it would have missed in earlier years,” said Hiren Jethva , a NASA and Morgan State University researcher who has closely tracked fires in the region for more than a decade.",
+  "MODIS (Moderate Resolution Imaging Spectroradiometer), a sensor on Aqua, captured the images above and below at about 4 p.m. local time (10:30 Universal Time) on November 8, 2026. That date, which coincided with Diwali festivities, fell within the busiest week for crop burning in 2026, according to Jethva. The small, circular plumes topped with puffs of white smoke scattered throughout the image are signs of “fresh, undiluted and unmixed smoke,” he said.",
+  "Jethva’s calculations show that Aqua’s MODIS made about 41,500 fire detections in Punjab between October 1 and November 28, 2026, compared with 4,900 for VIIRS (Visible Infrared Imaging Radiometer Suite), a similar sensor on the NOAA-20 satellite that makes observations at about 1 p.m. The much higher counts from Aqua’s MODIS are the result of a trend toward later burning times by farmers in that state, Jethva said. (Owing to differences in the fire-detection capabilities of MODIS and VIIRS , Jethva uses a scaling relationship to convert MODIS observations to a VIIRS-like spatial resolution .)",
+  "Jethva emphasized that context is required to properly interpret fire counts from MODIS and VIIRS because these sensors capture fire activity only during select times of the day and don’t detect every fire. For a more complete picture of fire activity, he recommends considering a wide range of data sources. It’s important, for instance, to consider how fire activity varies hourly by using observations from geostationary satellites . And other satellites and sensors that track the area of farmland burned each season and how much smoke is in the air are important for assessing long-term trends in fire activity, he said.",
+  "“We were fortunate this year to have a rare glimpse of late-afternoon fires because of Aqua’s changing orbit,” Jethva said. “But fire counts from MODIS and VIIRS are just one piece of the puzzle.”",
+  "NASA Earth Observatory images by Michala Garrison, using MODIS data from NASA EOSDIS LANCE and GIBS/Worldview . Story by Adam Voiland.",
+  "Stay up-to-date with the latest content from NASA as we explore the universe and discover more about our home planet.",
+  "During El Niño, a cascade of fires across the tropics begins in equatorial Asia and continues in the central and…",
+  "With Indonesia gripped by drought, fires are smoldering on the surface and underground.",
+  "NASA scientists are supplementing key fire-monitoring systems by digging deep into satellite data and finding fires that are smaller, cooler,…",
+  "Subscribe to the Earth Observatory and get the Earth in your inbox.",
+  "NASA’s Earth Observatory brings you the Earth, every day, with in-depth stories and stunning imagery.",
+  "Open access to NASA’s archive of Earth science data"
+ ],
+ "words": 655
+}
